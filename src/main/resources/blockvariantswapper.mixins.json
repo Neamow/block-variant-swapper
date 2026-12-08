@@ -3,7 +3,19 @@
 	"package": "net.neamow.blockvariantswapper.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
-		"ExampleMixin"
+		"BlockMixin",
+		"HopperBlockEntityMixin",
+		"ItemEntityMixin",
+		"PlayerInventoryMixin",
+		"RecipeMapMixin",
+		"ServerGamePacketListenerImplMixin",
+		"SlotMixin",
+		"accessor.IngredientAccessor",
+		"accessor.NormalCraftingRecipeAccessor",
+		"accessor.ShapedRecipeAccessor",
+		"accessor.ShapedRecipePatternAccessor",
+		"accessor.ShapelessRecipeAccessor",
+		"accessor.SingleItemRecipeAccessor"
 	],
 	"injectors": {
 		"defaultRequire": 1
