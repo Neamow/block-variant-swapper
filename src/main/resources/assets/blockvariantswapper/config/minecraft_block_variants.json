@@ -55,6 +55,12 @@
     "minecraft:brick_slab",
     "minecraft:brick_wall"
   ],
+  "minecraft:calcite": [
+    "minecraft:calcite",
+    "minecraft:calcite_stairs",
+    "minecraft:calcite_slab",
+    "minecraft:calcite_wall"
+  ],
   "minecraft:cherry_planks": [
     "minecraft:cherry_planks",
     "minecraft:cherry_stairs",
@@ -213,6 +219,12 @@
     "minecraft:oak_button",
     "minecraft:oak_pressure_plate"
   ],
+  "minecraft:packed_ice_bricks": [
+    "minecraft:packed_ice_bricks",
+    "minecraft:packed_ice_brick_stairs",
+    "minecraft:packed_ice_brick_slab",
+    "minecraft:packed_ice_brick_wall"
+  ],
   "minecraft:pale_oak_planks": [
     "minecraft:pale_oak_planks",
     "minecraft:pale_oak_stairs",
@@ -242,6 +254,18 @@
     "minecraft:polished_blackstone_brick_stairs",
     "minecraft:polished_blackstone_brick_slab",
     "minecraft:polished_blackstone_brick_wall"
+  ],
+  "minecraft:polished_calcite": [
+    "minecraft:polished_calcite",
+    "minecraft:polished_calcite_stairs",
+    "minecraft:polished_calcite_slab",
+    "minecraft:polished_calcite_wall"
+  ],
+  "minecraft:polished_calcite_bricks": [
+    "minecraft:polished_calcite_bricks",
+    "minecraft:polished_calcite_brick_stairs",
+    "minecraft:polished_calcite_brick_slab",
+    "minecraft:polished_calcite_brick_wall"
   ],
   "minecraft:polished_cinnabar": [
     "minecraft:polished_cinnabar",
@@ -351,6 +375,12 @@
   "minecraft:smooth_stone": [
     "minecraft:smooth_stone",
     "minecraft:smooth_stone_slab"
+  ],
+  "minecraft:snow_bricks": [
+    "minecraft:snow_bricks",
+    "minecraft:snow_brick_stairs",
+    "minecraft:snow_brick_slab",
+    "minecraft:snow_brick_wall"
   ],
   "minecraft:spruce_planks": [
     "minecraft:spruce_planks",
